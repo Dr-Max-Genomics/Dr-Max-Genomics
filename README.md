@@ -1,7 +1,7 @@
 # About Me
-BSc. Plant Biology and Biotechnology - University of Benin
-MSc. Level Coursework in Plant Pathology and Biosystems Analytics - University of Arizona
-PhD. Plant Pathology - University of Wisconsin-Madison
+BSc. Plant Biology and Biotechnology - University of Benin /
+MSc. Level Coursework in Plant Pathology and Biosystems Analytics - University of Arizona /
+PhD. Plant Pathology - University of Wisconsin-Madison /
 
 - 🔭 I’m currently working on the Silage Metagenome Project and Sequence Analysis of Fusarium genomes.
     - In addition, I am building predictive modelling tools for mycotoxin detection and quantification. 
